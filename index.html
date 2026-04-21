@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Aptitude | Future Edition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="blob"></div>
+    <div class="blob"></div>
+
+    <section id="login">
+        <div class="glass-card">
+            <div class="badge">Session 2026</div>
+            <h1>Aptitude <span class="glow">Portal</span></h1>
+            <p class="subtitle">Please verify your identity to proceed.</p>
+            
+            <div class="input-group">
+                <input type="text" placeholder="Candidate Username" required>
+                <input type="password" placeholder="Secure Password" required>
+            </div>
+
+            <div class="card-footer">
+                <a href="#levels" class="btn-main">Initialize App</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="levels">
+        <div class="glass-card">
+            <h1>Select <span class="glow">Level</span></h1>
+            <p class="subtitle">Adaptive difficulty based on selection.</p>
+            
+            <div class="selection-grid">
+                <div class="option easy">
+                    <div class="dot"></div>
+                    <span>Easy</span>
+                    <small>Logic Foundations</small>
+                </div>
+                <div class="option medium">
+                    <div class="dot"></div>
+                    <span>Medium</span>
+                    <small>Analytical Reasoning</small>
+                </div>
+                <div class="option hard">
+                    <div class="dot"></div>
+                    <span>Hard</span>
+                    <small>Advanced Calculus</small>
+                </div>
+            </div>
+
+            <div class="card-footer">
+                <a href="#questions" class="btn-main">Start Test</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="questions">
+        <div class="glass-card">
+            <div class="progress-bar"><div class="fill"></div></div>
+            <h1>Question <span class="glow">01</span></h1>
+            <p class="question-text">If 3x + 15 = 45, what is the value of x?</p>
+            
+            <div class="answer-list">
+                <label class="ans-item"><input type="radio" name="q1"> <span>10</span></label>
+                <label class="ans-item"><input type="radio" name="q1"> <span>15</span></label>
+                <label class="ans-item"><input type="radio" name="q1"> <span>5</span></label>
+            </div>
+
+            <div class="card-footer">
+                <a href="#score" class="btn-main">Submit Final</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="score">
+        <div class="glass-card centered">
+            <h1>Session <span class="glow">Result</span></h1>
+            <div class="score-circle">
+                <span class="number">95</span>
+                <span class="percent">%</span>
+            </div>
+            <p class="subtitle">Performance: Excellent</p>
+
+            <div class="card-footer">
+                <a href="#board" class="btn-main">Rankings</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="board">
+        <div class="glass-card">
+            <h1>Leader<span class="glow">board</span></h1>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr><th>Rank</th><th>Candidate</th><th>Accuracy</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr class="top"><td>1</td><td>Neo</td><td>100%</td></tr>
+                        <tr class="user"><td>2</td><td>You</td><td>95%</td></tr>
+                        <tr><td>3</td><td>Trinity</td><td>92%</td></tr>
+                        <tr><td>4</td><td>Morpheus</td><td>88%</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="card-footer">
+                <a href="#login" class="btn-main restart">Restart Session</a>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>

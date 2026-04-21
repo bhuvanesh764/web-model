@@ -1,0 +1,182 @@
+/* --- PRO PERFORMANCE THEME: RED, BLACK, YELLOW, WHITE --- */
+@import url('https://fonts.googleapis.com/css2?family=Syncopate:wght@700&family=Plus+Jakarta+Sans:wght@400;600;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-snap-type: y mandatory;
+}
+
+body {
+    background: #ffffff;
+    color: #000000;
+    overflow-x: hidden;
+}
+
+/* --- DYNAMIC BACKGROUND ELEMENTS --- */
+.blob {
+    position: fixed;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(255, 0, 0, 0.08) 0%, rgba(255, 255, 255, 0) 70%);
+    filter: blur(60px);
+    z-index: -1;
+}
+
+/* --- FULL SCREEN SECTIONS --- */
+section {
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    scroll-snap-align: start;
+}
+
+/* --- THE CARD (Yellow Shadows Removed) --- */
+.glass-card {
+    background: #ffffff;
+    border: 4px solid #000000;
+    border-radius: 0px; 
+    width: 100%;
+    max-width: 440px;
+    padding: 45px;
+    position: relative;
+    /* Only using Black and Red for depth now */
+    box-shadow: 12px 12px 0px #000000; 
+}
+
+/* --- TITLES & COMPATIBILITY FIX --- */
+h1 {
+    font-family: 'Syncopate', sans-serif;
+    font-weight: 700;
+    font-size: 1.8rem;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    
+    /* Gradient Color */
+    background: linear-gradient(90deg, #ff0000, #cc0000);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    display: block; 
+}
+
+.subtitle {
+    color: #000;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 35px;
+    font-size: 0.8rem;
+    /* Yellow used as a clean accent line instead of a shadow */
+    border-left: 6px solid #ffec00; 
+    padding-left: 10px;
+}
+
+/* --- FORM ELEMENTS --- */
+input[type="text"], input[type="password"] {
+    width: 100%;
+    padding: 16px;
+    background: #ffffff;
+    border: 3px solid #000000;
+    border-radius: 0px;
+    color: #000;
+    margin-bottom: 15px;
+    font-weight: 700;
+    outline: none;
+    transition: 0.2s;
+}
+
+input:focus {
+    background: #fff;
+    /* Shadow changed to Red for energy */
+    box-shadow: 6px 6px 0px #ff0000;
+}
+
+/* --- SELECTION OPTIONS --- */
+.option {
+    background: #ffffff;
+    padding: 18px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    border: 3px solid #000000;
+    transition: 0.2s;
+    font-weight: 800;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.option:hover {
+    background: #000;
+    color: #fff;
+    transform: translate(-4px, -4px);
+    box-shadow: 6px 6px 0px #ff0000;
+}
+
+/* --- SCORE DISPLAY (Yellow Accent) --- */
+.score-circle {
+    width: 160px;
+    height: 160px;
+    background: #000000;
+    border: 8px solid #ff0000; /* Bold Red Border */
+    border-radius: 50%;
+    margin: 25px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* Removed yellow shadow, used subtle red glow */
+    box-shadow: 0 10px 30px rgba(255, 0, 0, 0.2);
+}
+
+.score-circle .number {
+    font-family: 'Syncopate', sans-serif;
+    font-size: 3rem;
+    color: #ffec00; /* Yellow only for the important number */
+}
+
+/* --- BUTTONS --- */
+.btn-main {
+    background: #ff0000;
+    color: #ffffff;
+    padding: 20px;
+    text-transform: uppercase;
+    font-family: 'Syncopate', sans-serif;
+    font-weight: 700;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: 0.2s;
+    display: block;
+    width: 100%;
+    text-align: center;
+    border: 3px solid #000000;
+}
+
+.btn-main:hover {
+    background: #000000;
+    color: #ffffff;
+    transform: translate(-6px, -6px);
+    box-shadow: 8px 8px 0px #ff0000;
+}
+
+/* --- LEADERBOARD --- */
+table { width: 100%; border-collapse: collapse; }
+td { 
+    padding: 15px 10px; 
+    border-bottom: 3px solid #000000; 
+    font-weight: 800; 
+}
+
+/* User rank highlight: Yellow used as background fill, not shadow */
+.user { 
+    background: #ffec00; 
+    color: #000;
+}
